@@ -337,3 +337,151 @@ footer {
         gap: 22px;
     }
 }
+
+/* =========================
+   Photo Portfolio Sections
+========================= */
+
+.about-visual {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 34px;
+}
+
+.about-visual img {
+    width: 190px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(56, 39, 30, 0.14);
+}
+
+.about-visual span {
+    color: var(--latte);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 22px;
+    margin-top: 42px;
+    align-items: stretch;
+}
+
+.photo-card {
+    margin: 0;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--light-brown);
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(56, 39, 30, 0.06);
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.55s ease;
+}
+
+.photo-card:hover img {
+    transform: scale(1.035);
+}
+
+.photo-card figcaption {
+    padding: 15px 18px;
+    color: var(--coffee);
+    font-size: 13px;
+    letter-spacing: 0.4px;
+}
+
+.photo-wide img {
+    height: 340px;
+}
+
+.gallery-note {
+    margin-top: 28px;
+    color: #806D5C;
+    font-size: 14px;
+}
+
+.creative-gallery {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 22px;
+    margin-top: 42px;
+    align-items: start;
+}
+
+.fashion-card img {
+    height: 470px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.lifestyle-card img {
+    height: 470px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.creative-gallery figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 17px 20px 20px;
+}
+
+.creative-gallery figcaption strong {
+    color: var(--coffee);
+    font-size: 15px;
+}
+
+.creative-gallery figcaption span {
+    color: #806D5C;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .about-visual {
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .about-visual img {
+        width: 135px;
+        height: 170px;
+        flex-shrink: 0;
+    }
+
+    .about-visual span {
+        font-size: 15px;
+        padding-top: 12px;
+    }
+
+    .photo-grid,
+    .creative-gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .photo-card img,
+    .photo-wide img {
+        height: 260px;
+    }
+
+    .fashion-card img,
+    .lifestyle-card img {
+        height: auto;
+        max-height: 520px;
+        object-fit: contain;
+        background: #E8DED4;
+    }
+}
