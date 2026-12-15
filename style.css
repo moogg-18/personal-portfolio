@@ -1,0 +1,247 @@
+
+/* =========================
+   Ruby Personal Portfolio
+   Theme: Coffee Brown
+========================= */
+
+:root {
+    --cream: #F4EFE8;
+    --light-brown: #D8C3AE;
+    --latte: #B18A6A;
+    --coffee: #76543D;
+    --dark-coffee: #38271E;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Noto Sans TC", sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-coffee);
+    line-height: 1.8;
+}
+
+/* Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(244, 239, 232, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 18px 8%;
+    border-bottom: 1px solid var(--light-brown);
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--coffee);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--latte);
+}
+
+/* Main Sections */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 30px;
+}
+
+section {
+    padding: 90px 0;
+    scroll-margin-top: 80px;
+    border-bottom: 1px solid var(--light-brown);
+}
+
+section h2 {
+    font-size: 32px;
+    color: var(--coffee);
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+/* About */
+
+#about {
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#about h1 {
+    font-size: clamp(42px, 8vw, 76px);
+    color: var(--dark-coffee);
+    letter-spacing: 3px;
+}
+
+#about h2 {
+    font-size: 20px;
+    color: var(--latte);
+    margin: 10px 0 20px;
+}
+
+#about p {
+    max-width: 600px;
+    color: var(--coffee);
+}
+
+/* Skills */
+
+#skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-tag {
+    background: var(--white);
+    color: var(--coffee);
+    padding: 12px 24px;
+    border: 1px solid var(--light-brown);
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.skill-tag:hover {
+    background: var(--coffee);
+    color: var(--white);
+    transform: translateY(-5px);
+}
+
+/* Experience */
+
+#timeline {
+    border-left: 2px solid var(--latte);
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -37px;
+    top: 10px;
+    width: 12px;
+    height: 12px;
+    background: var(--coffee);
+    border-radius: 50%;
+}
+
+.timeline-item h3 {
+    color: var(--coffee);
+}
+
+.timeline-item p {
+    color: #806D5C;
+}
+
+/* Projects */
+
+#project-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--light-brown);
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(56, 39, 30, 0.12);
+}
+
+.project-card h3 {
+    color: var(--coffee);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #806D5C;
+    font-size: 14px;
+}
+
+/* Contact */
+
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    margin: 10px 0;
+}
+
+/* Footer */
+
+footer {
+    background: var(--dark-coffee);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    #project-list {
+        grid-template-columns: 1fr;
+    }
+
+    #about h1 {
+        font-size: 42px;
+    }
+}
